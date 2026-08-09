@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Book</title>
+    <link rel="stylesheet" href="/editBook/editBook.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Edit Book</h1>
+            <!-- Ссылка "Назад" будет динамически обновляться в JS, чтобы вести на страницу книги -->
+            <a href="/" id="btn-back" class="btn-back">← Back to Book</a>
+        </header>
+
+        <!-- Сообщение о загрузке, пока мы тянем данные из базы -->
+        <div id="loading-message" class="loading-message">Loading book data...</div>
+
+        <!-- Сама форма (изначально скрыта) -->
+        <form id="edit-book-form" class="book-form" style="display: none;">
+            <div class="form-group">
+                <label for="title">Book Title</label>
+                <input type="text" id="title" name="title" required maxlength="100">
+            </div>
+
+            <div class="form-group">
+                <label for="author">Author</label>
+                <input type="text" id="author" name="author" required maxlength="200">
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description</label>
+                <textarea id="description" name="description" required maxlength="2000" rows="5"></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Save Changes</button>
+            <div id="form-message" class="message"></div>
+        </form>
+    </div>
+
+    <script src="/editBook/editBook.js"></script>
+</body>
+</html>

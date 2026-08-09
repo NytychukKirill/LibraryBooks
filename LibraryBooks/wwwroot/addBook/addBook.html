@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Book</title>
+    <link rel="stylesheet" href="/addBook/addBook.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Add a New Book</h1>
+            <!-- Ссылка для возврата на главную -->
+            <a href="/" class="btn-back">Back to Library</a>
+        </header>
+
+        <form id="add-book-form" class="book-form">
+            <div class="form-group">
+                <label for="title">Book Title</label>
+                <!-- required и maxlength="100" соответствуют C# модели -->
+                <input type="text" id="title" name="title" required maxlength="100" placeholder="Enter book title">
+            </div>
+
+            <div class="form-group">
+                <label for="author">Author</label>
+                <!-- required и maxlength="200" соответствуют C# модели -->
+                <input type="text" id="author" name="author" required maxlength="200" placeholder="Enter author's name">
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description</label>
+                <!-- required и maxlength="2000" соответствуют C# модели -->
+                <textarea id="description" name="description" required maxlength="2000" rows="5" placeholder="Enter book description"></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Save Book</button>
+            <div id="form-message" class="message"></div>
+        </form>
+    </div>
+
+    <script src="/addBook/addBook.js"></script>
+</body>
+</html>
